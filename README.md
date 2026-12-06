@@ -1,59 +1,49 @@
-                                          Mentra - AI-Powered Teaching Assistant 
-📌 Project Overview
+MENTRA – AI Powered Teaching Assistant 👩‍🏫
 
-The AI-Powered Teaching Assistant is an intelligent learning application that uses Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) to support students and teachers.
-The system extracts information from uploaded textbooks and generates relevant answers and educational content based on user queries.
+MENTRA is an AI-powered teaching assistant that uses Retrieval-Augmented Generation (RAG) to generate textbook-based educational content. Teachers can upload PDF textbooks and generate MCQs, Fill in the Blanks, descriptive answers, key points, and PPT slide content.
 
-🎯 Objectives
+🚀 Features
 
-Extract and process textbook content.
-Retrieve relevant information using vector embeddings.
-Generate accurate answers using LLMs.
-Automatically create educational questions and answers.
-Support personalized and interactive learning.
+PDF textbook upload and text extraction
 
-🚀 Key Features
+Textbook-based question answering
 
-PDF Upload: Upload textbook materials.
-Question Answering: Generate descriptive answers.
-MCQ Generation: Automatically generate multiple-choice questions.
-Fill in the Blanks: Create fill-in-the-blank questions.
-Content Generation: Generate topic-based key points.
-PPT Generation: Create presentation slides from textbook topics.
+MCQ and Fill-in-the-Blank generation
+
+Descriptive answers (2, 6, and 12 marks)
+
+Key points and PPT slide generation
+
+PDF and PPT downloads
 
 🛠️ Technologies Used
 
-Python
-LangChain
-Retrieval-Augmented Generation (RAG)
-Sentence Transformers
-all-MiniLM-L6-v2
-ChromaDB
-Mistral-7B-Instruct
-Gradio
-Kaggle Notebook
+Programming Language: Python
 
-⚙️ Working Methodology
+AI Model: Mistral-7B-Instruct-v0.3
 
-Upload a textbook in PDF format.
-Extract text from the uploaded document.
-Divide the extracted text into smaller chunks.
-Convert chunks into vector embeddings.
-Store embeddings in ChromaDB.
-Retrieve relevant information based on user queries.
-Pass the retrieved context to the LLM.
-Generate answers and educational content.
+LLM Platform: Hugging Face API
 
-💡 Expected Outcome
+Development Platform: Kaggle Notebook
 
-The application provides an easy-to-use learning assistant that helps students understand textbook concepts and helps teachers prepare educational materials.
+GPU: NVIDIA T4 × 2
 
-🔮 Future Enhancement
+Framework: Gradio
 
-Voice-based interaction.
-Multilingual learning support.
-Personalized learning recommendations.
-Adaptive question generation.
-👩‍💻 Project Category
-LLM Applications – C3: A Tutor for Every Learner
+RAG Framework: LangChain
 
+Embedding Model: all-MiniLM-L6-v2
+
+Vector Database: ChromaDB
+
+PDF Processing: pdfplumber
+
+Output Generation: FPDF, python-pptx
+
+⚙️ Workflow
+
+PDF Upload → Text Extraction → Text Chunking → Embedding Generation → ChromaDB Retrieval → Mistral LLM → Educational Content Generation
+
+🎯 Objective
+
+To reduce teachers' manual effort in preparing educational materials and make textbook-based content generation faster and easier.
